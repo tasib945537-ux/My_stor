@@ -244,7 +244,7 @@ class MainActivity : Activity() {
             }
             val request = DownloadManager.Request(Uri.parse(entry.downloadUrl)).apply {
                 setTitle(entry.name)
-                setDescription("Downloading from " + entry.sourceLabel())
+                setDescription("Source: " + entry.url)
                 setMimeType("application/vnd.android.package-archive")
                 setNotificationVisibility(DownloadManager.Request.VISIBILITY_VISIBLE_NOTIFY_COMPLETED)
                 setAllowedOverMetered(true)
