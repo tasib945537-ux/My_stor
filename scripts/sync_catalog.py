@@ -77,8 +77,8 @@ def main():
         with open(OUT, encoding="utf-8") as f:
             existing = json.load(f)
         for item in existing:
-            if item.get("name") == "Minecraft":
-                rows["official:minecraft"] = item
+            if not item.get("downloadUrl"):
+                rows["manual:" + str(item.get("name", "app"))] = item
     except (OSError, ValueError):
         pass
 
