@@ -20,7 +20,10 @@ BLOCKED_TERMS = (
     "casino", "gambling", "sports betting", "betting", "sportsbook", "poker",
     "slot machine", "lottery", "adult", "porn", "xxx", "dating", "hookup",
     "vape", "cigarette", "tobacco", "alcohol", "beer", "wine", "whisky",
-    "marijuana", "cannabis", "weed", "cbd", "steroid", "recreational drug"
+    "marijuana", "cannabis", "weed", "cbd", "steroid", "recreational drug",
+    "firearm", "weapon", "gun", "rifle", "pistol", "ammunition", "ammo",
+    "knife", "taser", "pepper spray", "explosive", "detonator", "grenade",
+    "bomb", "prediction market", "stunt challenge"
 )
 
 def age_appropriate(app):
