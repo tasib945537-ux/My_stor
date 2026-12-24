@@ -20421,18 +20421,6 @@
     "source": "F-Droid"
   },
   {
-    "name": "com.mookie.circo",
-    "category": "Icon Pack",
-    "detail": "Free and open-source app",
-    "url": "https://f-droid.org/packages/com.mookie.circo/",
-    "access": "Free",
-    "downloadUrl": "https://f-droid.org/repo/com.mookie.circo_23.apk",
-    "sha256": "dc0daecabf4ab6b256d0bef55b4b9ae352a2e399fa5613f2bbdabc04bf902f50",
-    "version": "1.4.7",
-    "packageId": "com.mookie.circo",
-    "source": "F-Droid"
-  },
-  {
     "name": "com.mooneva.app",
     "category": "Health Manager",
     "detail": "Free and open-source app",
@@ -23553,18 +23541,6 @@
     "source": "F-Droid"
   },
   {
-    "name": "com.quaap.dodatheexploda",
-    "category": "Party Game",
-    "detail": "Free and open-source app",
-    "url": "http://quaap.com/D/DodaTheExploda",
-    "access": "Free",
-    "downloadUrl": "https://f-droid.org/repo/com.quaap.dodatheexploda_3.apk",
-    "sha256": "74158d0ddda1e9283071f1808cab5419392f6313e5dc7be86fef558acaa1cd99",
-    "version": "0.3",
-    "packageId": "com.quaap.dodatheexploda",
-    "source": "F-Droid"
-  },
-  {
     "name": "com.quaap.fishberserker",
     "category": "Puzzle Game",
     "detail": "Free and open-source app",
@@ -23598,18 +23574,6 @@
     "sha256": "c0cc0d0f7978f7b472c43edf8a27837a71dbfbc4a04a473c9b53c0ad385ac8c1",
     "version": "1.3",
     "packageId": "com.quaap.phonefonefun",
-    "source": "F-Droid"
-  },
-  {
-    "name": "com.quaap.primary",
-    "category": "Educational Game",
-    "detail": "Free and open-source app",
-    "url": "http://quaap.com/D/Primary",
-    "access": "Free",
-    "downloadUrl": "https://f-droid.org/repo/com.quaap.primary_33.apk",
-    "sha256": "20fadeb3ca5b73afa694bd18be027f0d8c7bf169faea7d99a6bfd9e8f5887c92",
-    "version": "0.3.3",
-    "packageId": "com.quaap.primary",
     "source": "F-Droid"
   },
   {
@@ -31497,18 +31461,6 @@
     "source": "F-Droid"
   },
   {
-    "name": "de.baumann.quitsmoking",
-    "category": "Sports & Health",
-    "detail": "Free and open-source app",
-    "url": "https://f-droid.org/packages/de.baumann.quitsmoking/",
-    "access": "Free",
-    "downloadUrl": "https://f-droid.org/repo/de.baumann.quitsmoking_22.apk",
-    "sha256": "26c4f3c80cfee44f5ef629c4842d76d2186cf6188e679316657ea4ca8e0d5731",
-    "version": "2.5",
-    "packageId": "de.baumann.quitsmoking",
-    "source": "F-Droid"
-  },
-  {
     "name": "de.behla.daylight",
     "category": "Mental Health",
     "detail": "Free and open-source app",
@@ -34026,18 +33978,6 @@
     "sha256": "1f6d707595819af838e2961902453206c9203dacbd295c9f0500f251b3720231",
     "version": "5.8.7",
     "packageId": "de.reimardoeffinger.quickdic",
-    "source": "F-Droid"
-  },
-  {
-    "name": "de.retujo.bierverkostung",
-    "category": "Writing",
-    "detail": "Free and open-source app",
-    "url": "https://f-droid.org/packages/de.retujo.bierverkostung/",
-    "access": "Free",
-    "downloadUrl": "https://f-droid.org/repo/de.retujo.bierverkostung_4.apk",
-    "sha256": "70b3f7ddf64a1357d06a0f5514ef0a9d4ca0c7d9332840770a6460916a2ffe0e",
-    "version": "1.2.1",
-    "packageId": "de.retujo.bierverkostung",
     "source": "F-Droid"
   },
   {
@@ -37041,18 +36981,6 @@
     "source": "F-Droid"
   },
   {
-    "name": "edu.berkeley.boinc",
-    "category": "Science & Education",
-    "detail": "Free and open-source app",
-    "url": "https://boinc.berkeley.edu/",
-    "access": "Free",
-    "downloadUrl": "https://f-droid.org/repo/edu.berkeley.boinc_80209.apk",
-    "sha256": "5dae73c8f31dc760b4f856f996b99b45fc4055a75f5db96544adbfe3bdece963",
-    "version": "8.2.9",
-    "packageId": "edu.berkeley.boinc",
-    "source": "F-Droid"
-  },
-  {
     "name": "edu.rit.csh.devin",
     "category": "Sports & Health",
     "detail": "Free and open-source app",
@@ -38109,30 +38037,6 @@
     "source": "F-Droid"
   },
   {
-    "name": "eu.veldsoft.vitosha.blackjack",
-    "category": "Card Game",
-    "detail": "Free and open-source app",
-    "url": "https://f-droid.org/packages/eu.veldsoft.vitosha.blackjack/",
-    "access": "Free",
-    "downloadUrl": "https://f-droid.org/repo/eu.veldsoft.vitosha.blackjack_2.apk",
-    "sha256": "87bf55d4eab43c7f2b0c0fd5e15f9adb69adec90aac33397f7c97637cdad7184",
-    "version": "2.0.0",
-    "packageId": "eu.veldsoft.vitosha.blackjack",
-    "source": "F-Droid"
-  },
-  {
-    "name": "eu.veldsoft.vitosha.poker.odds",
-    "category": "Game Helper",
-    "detail": "Free and open-source app",
-    "url": "https://f-droid.org/packages/eu.veldsoft.vitosha.poker.odds/",
-    "access": "Free",
-    "downloadUrl": "https://f-droid.org/repo/eu.veldsoft.vitosha.poker.odds_2.apk",
-    "sha256": "fbcc22997b29ef75d7e8ea3544aa8399d2cd1042b6ddf06dc99677431bcb292f",
-    "version": "2.0",
-    "packageId": "eu.veldsoft.vitosha.poker.odds",
-    "source": "F-Droid"
-  },
-  {
     "name": "eu.veldsoft.vitoshadm",
     "category": "Dice",
     "detail": "Free and open-source app",
@@ -38238,18 +38142,6 @@
     "sha256": "082f94b5d3fa3fe445604ef90295ba825bead33b696f87601c9eb82c231bb2f5",
     "version": "1.0.3",
     "packageId": "evil.spin",
-    "source": "F-Droid"
-  },
-  {
-    "name": "exa.lnx.a",
-    "category": "Development",
-    "detail": "Free and open-source app",
-    "url": "https://exalab.github.io/",
-    "access": "Free",
-    "downloadUrl": "https://f-droid.org/repo/exa.lnx.a_678.apk",
-    "sha256": "3d0caae9a6edb57f945c43e11070d16d19d333f93326d0870606cfc36b9b5cbc",
-    "version": "6.78 Stable",
-    "packageId": "exa.lnx.a",
     "source": "F-Droid"
   },
   {
@@ -49279,18 +49171,6 @@
     "source": "F-Droid"
   },
   {
-    "name": "network.loki.messenger.fdroid",
-    "category": "Internet",
-    "detail": "Free and open-source app",
-    "url": "https://getsession.org",
-    "access": "Free",
-    "downloadUrl": "https://f-droid.org/repo/network.loki.messenger.fdroid_4605.apk",
-    "sha256": "0f6e76b9c6292706a38356cd2c819a25f583b61676771c6bd420e71b7727f157",
-    "version": "1.33.12",
-    "packageId": "network.loki.messenger.fdroid",
-    "source": "F-Droid"
-  },
-  {
     "name": "network.mysterium.vpn",
     "category": "Internet",
     "detail": "Free and open-source app",
@@ -49420,18 +49300,6 @@
     "sha256": "0f6ba82d69296c33c66ee5d10aa18463e4953c2a6c3fd10e7e778c2cdae03303",
     "version": "0.118.0_v0.3.7_nix",
     "packageId": "com.termux.nix",
-    "source": "F-Droid"
-  },
-  {
-    "name": "nl.asymmetrics.droidshows",
-    "category": "Internet",
-    "detail": "Free and open-source app",
-    "url": "https://ltguillaume.github.io/DroidShows",
-    "access": "Free",
-    "downloadUrl": "https://f-droid.org/repo/nl.asymmetrics.droidshows_71110.apk",
-    "sha256": "e96f88670d39ea5faee21613d516c5a63a782e69e18403219beef52ca3886523",
-    "version": "7.11.10",
-    "packageId": "nl.asymmetrics.droidshows",
     "source": "F-Droid"
   },
   {
@@ -50272,18 +50140,6 @@
     "sha256": "fe36158a4ba3829f74aa43c50f3048c26f0a9e15635460b9d823cf01dbff034c",
     "version": "1.1.2",
     "packageId": "org.akanework.gramophone",
-    "source": "F-Droid"
-  },
-  {
-    "name": "org.akvo.rsr.up",
-    "category": "Internet",
-    "detail": "Free and open-source app",
-    "url": "https://f-droid.org/packages/org.akvo.rsr.up/",
-    "access": "Free",
-    "downloadUrl": "https://f-droid.org/repo/org.akvo.rsr.up_36.apk",
-    "sha256": "e6d5148b9d6ba95e9ff1ef21af5f303b95a904fecebd3351c3b0f42475ed20c0",
-    "version": "2.0.0",
-    "packageId": "org.akvo.rsr.up",
     "source": "F-Droid"
   },
   {
@@ -59442,18 +59298,6 @@
     "sha256": "ea0b2c38b6ee7429af920d1aed16e13b87cddc832f8ed67bb193bcc2c7004707",
     "version": "0.3.4",
     "packageId": "se.tube42.drum.android",
-    "source": "F-Droid"
-  },
-  {
-    "name": "se.tube42.kidsmem.android",
-    "category": "Educational Game",
-    "detail": "Free and open-source app",
-    "url": "https://f-droid.org/packages/se.tube42.kidsmem.android/",
-    "access": "Free",
-    "downloadUrl": "https://f-droid.org/repo/se.tube42.kidsmem.android_17.apk",
-    "sha256": "fe53a43347708510218c46239bf0a68daf1333dfffbb0cfca1fe3de1849c8b28",
-    "version": "1.7.0",
-    "packageId": "se.tube42.kidsmem.android",
     "source": "F-Droid"
   },
   {
