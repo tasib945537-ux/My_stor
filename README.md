@@ -1,18 +1,24 @@
 # My Stor
 
-A free Android app and game discovery store. The project is intended to help users find genuinely free apps and download them from trustworthy, clearly attributed sources.
+My Stor is a free Android app and game catalogue with direct APK downloads from sources that publish usable integrity hashes.
 
-## Core rules
-- Free apps and games only. No paid apps, cracked APKs, modded premium unlocks, or paywall bypasses.
-- Discover listings from the wider web, prioritizing official developer websites, F-Droid, and verified GitHub Releases. Add other sources only when their distribution rights and file integrity can be checked.
-- Never claim that every APK on the internet is safe or legal. Show source, version, file size, and SHA-256 where available.
-- Prefer official download pages and redirect users there when a direct APK cannot be verified.
-- Android's system installer handles installation and shows its normal confirmation/security prompts. No silent installs or protection bypasses.
-- Allow importing APKs the user owns or is authorized to use/distribute; inspect metadata and show warnings for unknown signatures.
-- Check installed versions and link to the developer's official update source.
+## Current catalogue
+- Automatically imports the official F-Droid repository index (about 5,000 listings, depending on the current index).
+- Checks selected developer-published GitHub Releases for APK assets that expose SHA-256 digests.
+- Refreshes the catalogue during scheduled runs (every 12 hours) and manual workflow runs.
+- Keeps official store links for apps without a verified direct APK. Paid products such as Minecraft link to the official store; no pirated or cracked APKs are hosted.
+- Filters age-restricted categories and terms from the catalogue.
 
-## Planned screens
-Home, Apps, Games, Categories, Search, Sources, Downloads, Updates, and Import APK.
+## Download and installation
+- Download is offered only when a HTTPS APK URL and a 64-character SHA-256 digest are available in the catalogue.
+- My Stor computes SHA-256 after download and compares it with the catalogue value before opening Android's package installer.
+- Android displays its normal install confirmation. My Stor does not silently install apps or bypass Android protections.
+- A matching hash confirms the file matches the catalogue entry; it is not a guarantee that an app is harmless. Prefer official repositories and review permissions.
+
+## Sources
+- F-Droid official repository index: https://f-droid.org/docs/All_our_APIs/
+- GitHub Releases API: https://docs.github.com/en/rest/releases/releases
+- APKs remain hosted by their original publisher/repository; My Stor does not rehost third-party APK files.
 
 ## Build
-Android APK builds will be produced with GitHub Actions after the Android project and workflow are added.
+GitHub Actions builds a debug APK on pushes and scheduled catalogue refreshes. The current APK is a debug build, not a production Play Store release.
