@@ -25,10 +25,16 @@ def get_json(url, github=False):
 def main():
     rows = {}
     index = get_json(FDROID_INDEX)
-    apps = index.get("apps", {})
+    apps = index.get("apps", [])
     packages = index.get("packages", {})
-    for app_id, app in apps.items():
-        versions = packages.get(app_id, [])
+    if isinstance(apps, dict):
+        app_items = list(apps.items())
+    else:
+        app_items = [(str(app.get("packageName") or app.get("package_name") or ""), app) for app in apps]
+    for app_id, app in app_items:
+        if not app_id:
+            continue
+        versions = packages.get(app_id, []) if isinstance(packages, dict) else []
         if not versions:
             continue
         version = versions[0]
