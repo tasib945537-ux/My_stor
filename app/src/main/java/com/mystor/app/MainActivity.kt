@@ -1,6 +1,11 @@
 package com.mystor.app
 
 import android.app.Activity
+import android.app.DownloadManager
+import android.content.BroadcastReceiver
+import android.content.Context
+import android.content.IntentFilter
+import android.os.Environment
 import android.os.Bundle
 import android.content.Intent
 import android.net.Uri
@@ -13,7 +18,7 @@ import org.json.JSONArray
 import java.net.URL
 
 class MainActivity : Activity() {
-    data class Entry(val name: String, val category: String, val detail: String, val url: String, val access: String = "Free")
+    data class Entry(val name: String, val category: String, val detail: String, val url: String, val access: String = "Free", val downloadUrl: String = "", val sha256: String = "", val version: String = "")
     private val entries = mutableListOf(
         Entry("Minecraft", "Games", "Official listing • paid game; check current price", "https://play.google.com/store/apps/details?id=com.mojang.minecraftpe", "Paid"),
         Entry("Roblox", "Games", "Official Google Play listing", "https://play.google.com/store/apps/details?id=com.roblox.client"),
@@ -41,6 +46,44 @@ class MainActivity : Activity() {
     private lateinit var search: EditText
     private var selected = "All"
     private val catalogUrl = "https://raw.githubusercontent.com/tasib945537-ux/My_stor/main/catalog/apps.json"
+    private val downloadHashes = mutableMapOf<Long, String>()
+    private val downloads by lazy { getSystemService(Context.DOWNLOAD_SERVICE) as DownloadManager }
+    private val downloadReceiver = object : BroadcastReceiver() {
+        override fun onReceive(context: Context, intent: Intent) {
+            if (intent.action != DownloadManager.ACTION_DOWNLOAD_COMPLETE) return
+            val id = intent.getLongExtra(DownloadManager.EXTRA_DOWNLOAD_ID, -1L)
+            val expected = downloadHashes.remove(id) ?: return
+            downloads.query(DownloadManager.Query().setFilterById(id)).use { cursor ->
+                if (!cursor.moveToFirst()) return
+                val statusIndex = cursor.getColumnIndex(DownloadManager.COLUMN_STATUS)
+                if (statusIndex < 0 || cursor.getInt(statusIndex) != DownloadManager.STATUS_SUCCESSFUL) {
+                    status.text = "Download failed. Open the official source page."
+                    return
+                }
+            }
+            val uri = downloads.getUriForDownloadedFile(id) ?: return
+            try {
+                val actual = contentResolver.openInputStream(uri)?.use { input ->
+                    val digest = java.security.MessageDigest.getInstance("SHA-256")
+                    val buffer = ByteArray(8192)
+                    while (true) { val n = input.read(buffer); if (n <= 0) break; digest.update(buffer, 0, n) }
+                    digest.digest().joinToString("") { "%02x".format(it) }
+                } ?: ""
+                if (!actual.equals(expected, true)) {
+                    status.text = "Security check failed: APK hash does not match catalogue."
+                    return
+                }
+                val install = Intent(Intent.ACTION_INSTALL_PACKAGE).apply {
+                    data = uri
+                    addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+                }
+                status.text = "Hash matched • opening Android installer..."
+                startActivity(install)
+            } catch (e: Exception) {
+                status.text = "Install could not start: " + (e.message ?: "unknown error")
+            }
+        }
+    }
     private val categories = listOf("All", "Games", "Browsers", "Education", "Communication", "Media", "Utilities", "Creativity", "Maps", "App Stores", "Developer Tools", "Security")
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -105,6 +148,13 @@ class MainActivity : Activity() {
             override fun afterTextChanged(s: Editable?) {}
         })
         setContentView(root)
+        val filter = IntentFilter(DownloadManager.ACTION_DOWNLOAD_COMPLETE)
+        if (android.os.Build.VERSION.SDK_INT >= 33) {
+            registerReceiver(downloadReceiver, filter, Context.RECEIVER_NOT_EXPORTED)
+        } else {
+            @Suppress("DEPRECATION")
+            registerReceiver(downloadReceiver, filter)
+        }
         render("")
         loadCatalog()
     }
@@ -126,7 +176,10 @@ class MainActivity : Activity() {
                     val detail = item.optString("detail")
                     val url = item.optString("url")
                     val access = item.optString("access", "Free")
-                    if (name.isNotBlank() && url.startsWith("https://")) fresh.add(Entry(name, category, detail, url, access))
+                    val downloadUrl = item.optString("downloadUrl")
+                    val sha256 = item.optString("sha256")
+                    val version = item.optString("version")
+                    if (name.isNotBlank() && url.startsWith("https://")) fresh.add(Entry(name, category, detail, url, access, downloadUrl, sha256, version))
                 }
                 runOnUiThread {
                     if (fresh.isNotEmpty()) {
@@ -163,8 +216,14 @@ class MainActivity : Activity() {
                     setTextColor(Color.LTGRAY)
                     setPadding(0, 4, 0, 6)
                 })
+                if (entry.downloadUrl.startsWith("https://") && entry.sha256.matches(Regex("[a-fA-F0-9]{64}"))) {
+                    card.addView(Button(this).apply {
+                        text = if (entry.version.isNotBlank()) "Download & Install • " + entry.version else "Download & Install"
+                        setOnClickListener { downloadAndInstall(entry) }
+                    })
+                }
                 card.addView(Button(this).apply {
-                    text = if (entry.access == "Paid") "View official store page" else "View source / store"
+                    text = if (entry.access == "Paid") "View official store page" else "View source / details"
                     setOnClickListener { open(entry.url) }
                 })
                 list.addView(card, LinearLayout.LayoutParams(-1, -2).apply { bottomMargin = 9 })
@@ -173,6 +232,36 @@ class MainActivity : Activity() {
             text = "No matching apps. Try another search."
             setTextColor(Color.WHITE)
         })
+    }
+
+
+    private fun downloadAndInstall(entry: Entry) {
+        try {
+            if (android.os.Build.VERSION.SDK_INT >= 26 && !packageManager.canRequestPackageInstalls()) {
+                status.text = "Allow My Stor to request installs, then tap Download & Install again."
+                startActivity(Intent(Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES, Uri.parse("package:$packageName")))
+                return
+            }
+            val request = DownloadManager.Request(Uri.parse(entry.downloadUrl)).apply {
+                setTitle(entry.name)
+                setDescription("Downloading from " + entry.sourceLabel())
+                setMimeType("application/vnd.android.package-archive")
+                setNotificationVisibility(DownloadManager.Request.VISIBILITY_VISIBLE_NOTIFY_COMPLETED)
+                setAllowedOverMetered(true)
+                setAllowedOverRoaming(false)
+                setDestinationInExternalFilesDir(this@MainActivity, Environment.DIRECTORY_DOWNLOADS, entry.name.replace(Regex("[^A-Za-z0-9._-]"), "_") + ".apk")
+            }
+            val id = downloads.enqueue(request)
+            downloadHashes[id] = entry.sha256.lowercase()
+            status.text = "Downloading " + entry.name + " • Android will ask before installation."
+        } catch (e: Exception) {
+            status.text = "Download could not start: " + (e.message ?: "unknown error")
+        }
+    }
+
+    override fun onDestroy() {
+        try { unregisterReceiver(downloadReceiver) } catch (_: Exception) {}
+        super.onDestroy()
     }
 
     private fun chooseApk() {
