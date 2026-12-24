@@ -13617,18 +13617,6 @@
     "source": "F-Droid"
   },
   {
-    "name": "com.ghstudios.android.mhgendatabase",
-    "category": "Game Helper",
-    "detail": "Free and open-source app",
-    "url": "https://f-droid.org/packages/com.ghstudios.android.mhgendatabase/",
-    "access": "Free",
-    "downloadUrl": "https://f-droid.org/repo/com.ghstudios.android.mhgendatabase_21.apk",
-    "sha256": "48bb2e6f00521d0b3a29f229caaeb3378d066fb94f04efc057b59b401f35a7f5",
-    "version": "2.3.6",
-    "packageId": "com.ghstudios.android.mhgendatabase",
-    "source": "F-Droid"
-  },
-  {
     "name": "com.giacomomensio.ricevapp",
     "category": "Finance Manager",
     "detail": "Free and open-source app",
@@ -31905,18 +31893,6 @@
     "source": "F-Droid"
   },
   {
-    "name": "de.democracydeutschland.app",
-    "category": "Science & Education",
-    "detail": "Free and open-source app",
-    "url": "https://www.democracy-deutschland.de/",
-    "access": "Free",
-    "downloadUrl": "https://f-droid.org/repo/de.democracydeutschland.app_103580.apk",
-    "sha256": "aae4c555a0cb3884720ce5d03fc1b640a0f1e3af0c452baeabc321f0f6388b39",
-    "version": "1.5.13",
-    "packageId": "de.democracydeutschland.app",
-    "source": "F-Droid"
-  },
-  {
     "name": "de.dennysubke.oniondrop.standalone",
     "category": "File Transfer",
     "detail": "Free and open-source app",
@@ -40220,18 +40196,6 @@
     "source": "F-Droid"
   },
   {
-    "name": "info.metadude.android.bitsundbaeume.schedule",
-    "category": "Schedule",
-    "detail": "Free and open-source app",
-    "url": "https://f-droid.org/packages/info.metadude.android.bitsundbaeume.schedule/",
-    "access": "Free",
-    "downloadUrl": "https://f-droid.org/repo/info.metadude.android.bitsundbaeume.schedule_90.apk",
-    "sha256": "a636da2e9fd2ee7c4a76923ffc934339264d2431e77e12bcb93b32f194afd294",
-    "version": "1.55.1-Bits-und-Baeume-Edition",
-    "packageId": "info.metadude.android.bitsundbaeume.schedule",
-    "source": "F-Droid"
-  },
-  {
     "name": "info.metadude.android.cccamp.schedule",
     "category": "Schedule",
     "detail": "Free and open-source app",
@@ -40241,18 +40205,6 @@
     "sha256": "c57436390e8dfe15324019825276ebd754f46613bce84a336863180f831808e5",
     "version": "1.61.0-CCCamp-Edition",
     "packageId": "info.metadude.android.cccamp.schedule",
-    "source": "F-Droid"
-  },
-  {
-    "name": "info.metadude.android.clt.schedule",
-    "category": "Schedule",
-    "detail": "Free and open-source app",
-    "url": "https://f-droid.org/packages/info.metadude.android.clt.schedule/",
-    "access": "Free",
-    "downloadUrl": "https://f-droid.org/repo/info.metadude.android.clt.schedule_117.apk",
-    "sha256": "65705096adde178669181a714c64468b12517ec3fc32d89435961551dba3b299",
-    "version": "1.74.2-CLT-Edition",
-    "packageId": "info.metadude.android.clt.schedule",
     "source": "F-Droid"
   },
   {
@@ -40277,18 +40229,6 @@
     "sha256": "840b6dd19f722c715a29db3fdeca3c9367eb0bb16a4618b0043086bac2aa089b",
     "version": "1.77.1-Datenspuren-Edition",
     "packageId": "info.metadude.android.datenspuren.schedule",
-    "source": "F-Droid"
-  },
-  {
-    "name": "info.metadude.android.divoc.schedule",
-    "category": "Schedule",
-    "detail": "Free and open-source app",
-    "url": "https://f-droid.org/packages/info.metadude.android.divoc.schedule/",
-    "access": "Free",
-    "downloadUrl": "https://f-droid.org/repo/info.metadude.android.divoc.schedule_88.apk",
-    "sha256": "e8330a744fc2ee0351a71b84020970273b7f809e17fc6031bfb7fd8f4f4a62d0",
-    "version": "1.54.0-DiVOC-Edition",
-    "packageId": "info.metadude.android.divoc.schedule",
     "source": "F-Droid"
   },
   {
@@ -40337,54 +40277,6 @@
     "sha256": "3dda265cf2e641f746cf63ca782bb21221839672911f439f7957508d66357908",
     "version": "1.71.0-FOSS4G-Europe-Edition",
     "packageId": "info.metadude.android.foss4g.schedule",
-    "source": "F-Droid"
-  },
-  {
-    "name": "info.metadude.android.fossgis.schedule",
-    "category": "Schedule",
-    "detail": "Free and open-source app",
-    "url": "https://f-droid.org/packages/info.metadude.android.fossgis.schedule/",
-    "access": "Free",
-    "downloadUrl": "https://f-droid.org/repo/info.metadude.android.fossgis.schedule_119.apk",
-    "sha256": "e0720d5cb790e59553b008620e9398917e94ada3f46191c550dc7042a305e007",
-    "version": "1.74.4-FOSSGIS-Edition",
-    "packageId": "info.metadude.android.fossgis.schedule",
-    "source": "F-Droid"
-  },
-  {
-    "name": "info.metadude.android.froscon.schedule",
-    "category": "Schedule",
-    "detail": "Free and open-source app",
-    "url": "https://f-droid.org/packages/info.metadude.android.froscon.schedule/",
-    "access": "Free",
-    "downloadUrl": "https://f-droid.org/repo/info.metadude.android.froscon.schedule_121.apk",
-    "sha256": "80b3b67138bcd806282a47c3e13fbb67a43f33a9c9e477d581191793c6bda263",
-    "version": "1.77.1-FrOSCon-Edition",
-    "packageId": "info.metadude.android.froscon.schedule",
-    "source": "F-Droid"
-  },
-  {
-    "name": "info.metadude.android.gpn.schedule",
-    "category": "Schedule",
-    "detail": "Free and open-source app",
-    "url": "https://f-droid.org/packages/info.metadude.android.gpn.schedule/",
-    "access": "Free",
-    "downloadUrl": "https://f-droid.org/repo/info.metadude.android.gpn.schedule_119.apk",
-    "sha256": "bec59a5961807358fbe9b640f6f3dd11858b0a2d62c1907ee67be5140d9bea68",
-    "version": "1.76.0-GPN-Edition",
-    "packageId": "info.metadude.android.gpn.schedule",
-    "source": "F-Droid"
-  },
-  {
-    "name": "info.metadude.android.hackover.schedule",
-    "category": "Schedule",
-    "detail": "Free and open-source app",
-    "url": "https://f-droid.org/packages/info.metadude.android.hackover.schedule/",
-    "access": "Free",
-    "downloadUrl": "https://f-droid.org/repo/info.metadude.android.hackover.schedule_120.apk",
-    "sha256": "bf41b0f64ad7ee37523c5f7337ec339873a87cd73d6b6e33c4556766b33c367d",
-    "version": "1.77.0-Hackover-Edition",
-    "packageId": "info.metadude.android.hackover.schedule",
     "source": "F-Droid"
   },
   {
@@ -44897,18 +44789,6 @@
     "sha256": "63bd6a76ae499155bc05741c90705e18f1d64c2deac220207f83c3be45369b36",
     "version": "1.5.0",
     "packageId": "ir.ammari.nodelook",
-    "source": "F-Droid"
-  },
-  {
-    "name": "ir.hsn6.tpb",
-    "category": "Strategy Game",
-    "detail": "Free and open-source app",
-    "url": "https://f-droid.org/packages/ir.hsn6.tpb/",
-    "access": "Free",
-    "downloadUrl": "https://f-droid.org/repo/ir.hsn6.tpb_2.apk",
-    "sha256": "37ffc01c030e3d24eb2e2129c8f91684ac5c97251ca0101f2759e57fbebe6c7f",
-    "version": "1.0.1",
-    "packageId": "ir.hsn6.tpb",
     "source": "F-Droid"
   },
   {
@@ -51532,18 +51412,6 @@
     "sha256": "50f82027e834335b77d9b8c63f7009fa28bc7617c9662fac3176b7b7ce8f7185",
     "version": "0.7.0",
     "packageId": "org.digiagriapp",
-    "source": "F-Droid"
-  },
-  {
-    "name": "org.disroot.disrootapp",
-    "category": "Internet",
-    "detail": "Free and open-source app",
-    "url": "https://disroot.org",
-    "access": "Free",
-    "downloadUrl": "https://f-droid.org/repo/org.disroot.disrootapp_38.apk",
-    "sha256": "3dd107149293e8fba420c66b293d7b628f200dde8e6c7039675fc2cfa71465bc",
-    "version": "2.2.3",
-    "packageId": "org.disroot.disrootapp",
     "source": "F-Droid"
   },
   {
