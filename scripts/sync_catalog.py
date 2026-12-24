@@ -16,6 +16,16 @@ GITHUB_REPOS = [
     "MuntashirAkon/AppManager",
 ]
 HEADERS = {"User-Agent": "MyStor-Catalogue/1.0", "Accept": "application/vnd.github+json"}
+BLOCKED_TERMS = (
+    "casino", "gambling", "sports betting", "betting", "sportsbook", "poker",
+    "slot machine", "lottery", "adult", "porn", "xxx", "dating", "hookup",
+    "vape", "cigarette", "tobacco", "alcohol", "beer", "wine", "whisky",
+    "marijuana", "cannabis", "weed", "cbd", "steroid", "recreational drug"
+)
+
+def age_appropriate(app):
+    text = " ".join(str(app.get(k, "")) for k in ("name", "summary", "description", "categories")).casefold()
+    return not any(term in text for term in BLOCKED_TERMS)
 
 def get_json(url, github=False):
     req = urllib.request.Request(url, headers=HEADERS if github else {"User-Agent": "MyStor-Catalogue/1.0"})
@@ -32,7 +42,7 @@ def main():
     else:
         app_items = [(str(app.get("packageName") or app.get("package_name") or ""), app) for app in apps]
     for app_id, app in app_items:
-        if not app_id:
+        if not app_id or not age_appropriate(app):
             continue
         versions = packages.get(app_id, []) if isinstance(packages, dict) else []
         if not versions:
@@ -62,6 +72,9 @@ def main():
             for asset in release.get("assets", []):
                 name = asset.get("name", "")
                 digest = asset.get("digest") or ""
+                release_text = (repo + " " + name + " " + str(release.get("name", "")) + " " + str(release.get("body", ""))).casefold()
+                if any(term in release_text for term in BLOCKED_TERMS):
+                    continue
                 if not name.lower().endswith(".apk") or not digest.startswith("sha256:"):
                     continue
                 key = f"github:{repo}:{name}"
