@@ -19,8 +19,10 @@ jobs:
         with:
           python-version: "3.x"
       - name: Refresh official free APK catalogue
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: python scripts/sync_catalog.py
       - name: Commit refreshed catalogue
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
