@@ -18,7 +18,7 @@ import org.json.JSONArray
 import java.net.URL
 
 class MainActivity : Activity() {
-    data class Entry(val name: String, val category: String, val detail: String, val url: String, val access: String = "Free", val downloadUrl: String = "", val sha256: String = "", val version: String = "")
+    data class Entry(val name: String, val category: String, val detail: String, val url: String, val access: String = "Free", val downloadUrl: String = "", val sha256: String = "", val version: String = "", val source: String = "")
     private val entries = mutableListOf(
         Entry("Minecraft", "Games", "Official listing • paid game; check current price", "https://play.google.com/store/apps/details?id=com.mojang.minecraftpe", "Paid"),
         Entry("Roblox", "Games", "Official Google Play listing", "https://play.google.com/store/apps/details?id=com.roblox.client"),
@@ -179,7 +179,8 @@ class MainActivity : Activity() {
                     val downloadUrl = item.optString("downloadUrl")
                     val sha256 = item.optString("sha256")
                     val version = item.optString("version")
-                    if (name.isNotBlank() && url.startsWith("https://")) fresh.add(Entry(name, category, detail, url, access, downloadUrl, sha256, version))
+                    val source = item.optString("source")
+                    if (name.isNotBlank() && url.startsWith("https://")) fresh.add(Entry(name, category, detail, url, access, downloadUrl, sha256, version, source))
                 }
                 runOnUiThread {
                     if (fresh.isNotEmpty()) {
