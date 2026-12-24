@@ -195,7 +195,7 @@ class MainActivity : Activity() {
         }
         try {
             val install = Intent(Intent.ACTION_INSTALL_PACKAGE).apply {
-                data = apkUri
+                this.data = apkUri
                 addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
             }
             startActivity(install)
