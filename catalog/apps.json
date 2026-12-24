@@ -1,0 +1,142 @@
+[
+  {
+    "name": "Minecraft",
+    "category": "Games",
+    "detail": "Official listing • paid game; check current price",
+    "url": "https://play.google.com/store/apps/details?id=com.mojang.minecraftpe",
+    "access": "Paid"
+  },
+  {
+    "name": "Roblox",
+    "category": "Games",
+    "detail": "Official Google Play listing",
+    "url": "https://play.google.com/store/apps/details?id=com.roblox.client",
+    "access": "Free"
+  },
+  {
+    "name": "Free Fire",
+    "category": "Games",
+    "detail": "Official Google Play listing",
+    "url": "https://play.google.com/store/apps/details?id=com.dts.freefireth",
+    "access": "Free"
+  },
+  {
+    "name": "Among Us",
+    "category": "Games",
+    "detail": "Official listing • availability and price may vary",
+    "url": "https://play.google.com/store/apps/details?id=com.innersloth.spacemafia",
+    "access": "Check store"
+  },
+  {
+    "name": "F-Droid",
+    "category": "App Stores",
+    "detail": "Free and open-source Android app catalogue",
+    "url": "https://f-droid.org/",
+    "access": "Free"
+  },
+  {
+    "name": "IzzyOnDroid",
+    "category": "App Stores",
+    "detail": "Curated free and open-source Android apps",
+    "url": "https://apt.izzysoft.de/fdroid/",
+    "access": "Free"
+  },
+  {
+    "name": "GitHub Releases",
+    "category": "Developer Tools",
+    "detail": "Apps published by their developers",
+    "url": "https://github.com/releases",
+    "access": "Free"
+  },
+  {
+    "name": "Google Play",
+    "category": "App Stores",
+    "detail": "Official publisher listings and updates",
+    "url": "https://play.google.com/store",
+    "access": "Store"
+  },
+  {
+    "name": "Firefox",
+    "category": "Browsers",
+    "detail": "Official browser listing",
+    "url": "https://play.google.com/store/apps/details?id=org.mozilla.firefox",
+    "access": "Free"
+  },
+  {
+    "name": "Brave Browser",
+    "category": "Browsers",
+    "detail": "Official browser listing",
+    "url": "https://play.google.com/store/apps/details?id=com.brave.browser",
+    "access": "Free"
+  },
+  {
+    "name": "VLC",
+    "category": "Media",
+    "detail": "Free media player",
+    "url": "https://play.google.com/store/apps/details?id=org.videolan.vlc",
+    "access": "Free"
+  },
+  {
+    "name": "Krita",
+    "category": "Creativity",
+    "detail": "Digital painting app information",
+    "url": "https://krita.org/",
+    "access": "Free"
+  },
+  {
+    "name": "Wikipedia",
+    "category": "Education",
+    "detail": "Free encyclopedia app",
+    "url": "https://play.google.com/store/apps/details?id=org.wikipedia",
+    "access": "Free"
+  },
+  {
+    "name": "Khan Academy",
+    "category": "Education",
+    "detail": "Free learning app",
+    "url": "https://play.google.com/store/apps/details?id=org.khanacademy.android",
+    "access": "Free"
+  },
+  {
+    "name": "Telegram",
+    "category": "Communication",
+    "detail": "Official app listing",
+    "url": "https://play.google.com/store/apps/details?id=org.telegram.messenger",
+    "access": "Free"
+  },
+  {
+    "name": "Signal",
+    "category": "Communication",
+    "detail": "Official app listing",
+    "url": "https://play.google.com/store/apps/details?id=org.thoughtcrime.securesms",
+    "access": "Free"
+  },
+  {
+    "name": "Organic Maps",
+    "category": "Maps",
+    "detail": "Free offline maps",
+    "url": "https://play.google.com/store/apps/details?id=app.organicmaps",
+    "access": "Free"
+  },
+  {
+    "name": "Amaze File Manager",
+    "category": "Utilities",
+    "detail": "Open-source file manager",
+    "url": "https://f-droid.org/packages/com.amaze.filemanager/",
+    "access": "Free"
+  },
+  {
+    "name": "KeePassDX",
+    "category": "Security",
+    "detail": "Open-source password manager",
+    "url": "https://f-droid.org/packages/com.kunzisoft.keepass.libre/",
+    "access": "Free"
+  },
+  {
+    "name": "SimpleX Chat",
+    "category": "Communication",
+    "detail": "Privacy-focused messenger",
+    "url": "https://simplex.chat/",
+    "access": "Free"
+  }
+]
