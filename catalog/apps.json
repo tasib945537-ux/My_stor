@@ -2126,6 +2126,18 @@
     "source": "F-Droid"
   },
   {
+    "name": "AppManager (v4.1.1)",
+    "category": "Developer Releases",
+    "detail": "Developer-published APK • AppManager_v4.1.1.apk",
+    "url": "https://github.com/MuntashirAkon/AppManager/releases/tag/v4.1.1",
+    "access": "Free",
+    "downloadUrl": "https://github.com/MuntashirAkon/AppManager/releases/download/v4.1.1/AppManager_v4.1.1.apk",
+    "sha256": "2540d6d9352acd8b04d6210140630a380abb1bc46ad4745c89ad97603dee3c40",
+    "version": "v4.1.1",
+    "packageId": "",
+    "source": "GitHub: MuntashirAkon/AppManager"
+  },
+  {
     "name": "aq.metallists.loudbang",
     "category": "Connectivity",
     "detail": "Free and open-source app",
@@ -38224,6 +38236,18 @@
     "source": "F-Droid"
   },
   {
+    "name": "File-Manager (1.6.5)",
+    "category": "Developer Releases",
+    "detail": "Developer-published APK • file-manager-17-foss-release.apk",
+    "url": "https://github.com/FossifyOrg/File-Manager/releases/tag/1.6.5",
+    "access": "Free",
+    "downloadUrl": "https://github.com/FossifyOrg/File-Manager/releases/download/1.6.5/file-manager-17-foss-release.apk",
+    "sha256": "ba653eade09420992b7d0168febf2bf2b7c0b5392c0c1199a5c2a752d20dc9f4",
+    "version": "1.6.5",
+    "packageId": "",
+    "source": "GitHub: FossifyOrg/File-Manager"
+  },
+  {
     "name": "FilmFlip",
     "category": "Camera",
     "detail": "Free and open-source app",
@@ -39208,6 +39232,66 @@
     "version": "2.1",
     "packageId": "gal.sli.singal",
     "source": "F-Droid"
+  },
+  {
+    "name": "Gallery (1.14.3)",
+    "category": "Developer Releases",
+    "detail": "Developer-published APK • gallery-50-foss-release.apk",
+    "url": "https://github.com/FossifyOrg/Gallery/releases/tag/1.14.3",
+    "access": "Free",
+    "downloadUrl": "https://github.com/FossifyOrg/Gallery/releases/download/1.14.3/gallery-50-foss-release.apk",
+    "sha256": "2d330eda61579d2ae499bc2accab6e4d6bb77de96d2877ff90e481fac96e1b76",
+    "version": "1.14.3",
+    "packageId": "",
+    "source": "GitHub: FossifyOrg/Gallery"
+  },
+  {
+    "name": "Gallery (1.14.3)",
+    "category": "Developer Releases",
+    "detail": "Developer-published APK • gallery-51-foss-armeabi-v7a-release.apk",
+    "url": "https://github.com/FossifyOrg/Gallery/releases/tag/1.14.3",
+    "access": "Free",
+    "downloadUrl": "https://github.com/FossifyOrg/Gallery/releases/download/1.14.3/gallery-51-foss-armeabi-v7a-release.apk",
+    "sha256": "91f47e6c00d3c19b12b1544f33683e985c959620f1546c3754e62ed4c9cec302",
+    "version": "1.14.3",
+    "packageId": "",
+    "source": "GitHub: FossifyOrg/Gallery"
+  },
+  {
+    "name": "Gallery (1.14.3)",
+    "category": "Developer Releases",
+    "detail": "Developer-published APK • gallery-52-foss-arm64-v8a-release.apk",
+    "url": "https://github.com/FossifyOrg/Gallery/releases/tag/1.14.3",
+    "access": "Free",
+    "downloadUrl": "https://github.com/FossifyOrg/Gallery/releases/download/1.14.3/gallery-52-foss-arm64-v8a-release.apk",
+    "sha256": "9fd3e3ba6843825728872cc9e7ca236450fb207c69fe7423b7aeb83dca42da67",
+    "version": "1.14.3",
+    "packageId": "",
+    "source": "GitHub: FossifyOrg/Gallery"
+  },
+  {
+    "name": "Gallery (1.14.3)",
+    "category": "Developer Releases",
+    "detail": "Developer-published APK • gallery-53-foss-x86-release.apk",
+    "url": "https://github.com/FossifyOrg/Gallery/releases/tag/1.14.3",
+    "access": "Free",
+    "downloadUrl": "https://github.com/FossifyOrg/Gallery/releases/download/1.14.3/gallery-53-foss-x86-release.apk",
+    "sha256": "9e85d8fb2e5dfdd8c781292b10cabfd3e4cff5057867236275962ce0b9e5c4e3",
+    "version": "1.14.3",
+    "packageId": "",
+    "source": "GitHub: FossifyOrg/Gallery"
+  },
+  {
+    "name": "Gallery (1.14.3)",
+    "category": "Developer Releases",
+    "detail": "Developer-published APK • gallery-54-foss-x86_64-release.apk",
+    "url": "https://github.com/FossifyOrg/Gallery/releases/tag/1.14.3",
+    "access": "Free",
+    "downloadUrl": "https://github.com/FossifyOrg/Gallery/releases/download/1.14.3/gallery-54-foss-x86_64-release.apk",
+    "sha256": "b8c79529cd88edd87972a5d10e4deace6499cf45a4f31a4444535bc0bd4b6507",
+    "version": "1.14.3",
+    "packageId": "",
+    "source": "GitHub: FossifyOrg/Gallery"
   },
   {
     "name": "gallery.memories",
@@ -45346,6 +45430,30 @@
     "access": "Free"
   },
   {
+    "name": "KeePassDX (4.6.3)",
+    "category": "Developer Releases",
+    "detail": "Developer-published APK • KeePassDX-4.6.3-free.apk",
+    "url": "https://github.com/Kunzisoft/KeePassDX/releases/tag/4.6.3",
+    "access": "Free",
+    "downloadUrl": "https://github.com/Kunzisoft/KeePassDX/releases/download/4.6.3/KeePassDX-4.6.3-free.apk",
+    "sha256": "57910c13233b90b298aaa2b688bf266a22c2a0b7f4c5f28b379a6f9dfc4647b4",
+    "version": "4.6.3",
+    "packageId": "",
+    "source": "GitHub: Kunzisoft/KeePassDX"
+  },
+  {
+    "name": "KeePassDX (4.6.3)",
+    "category": "Developer Releases",
+    "detail": "Developer-published APK • KeePassDX-4.6.3-libre.apk",
+    "url": "https://github.com/Kunzisoft/KeePassDX/releases/tag/4.6.3",
+    "access": "Free",
+    "downloadUrl": "https://github.com/Kunzisoft/KeePassDX/releases/download/4.6.3/KeePassDX-4.6.3-libre.apk",
+    "sha256": "a02ebf4d4ce9e7c274979a793133b8037b755a98959933c1aedc7e2b1717cdf5",
+    "version": "4.6.3",
+    "packageId": "",
+    "source": "GitHub: Kunzisoft/KeePassDX"
+  },
+  {
     "name": "Keycard Pal Offline",
     "category": "Security",
     "detail": "Free and open-source app",
@@ -47069,6 +47177,18 @@
     "version": "1.3",
     "packageId": "neion.nlchr2",
     "source": "F-Droid"
+  },
+  {
+    "name": "Neo-Store (1.3.3)",
+    "category": "Developer Releases",
+    "detail": "Developer-published APK • Neo_Store_1.3.3_release.apk",
+    "url": "https://github.com/NeoApplications/Neo-Store/releases/tag/1.3.3",
+    "access": "Free",
+    "downloadUrl": "https://github.com/NeoApplications/Neo-Store/releases/download/1.3.3/Neo_Store_1.3.3_release.apk",
+    "sha256": "4bcdf96667fdc89c357ab4a3a3aea6fb22181e69783427982a2be0707dd347bf",
+    "version": "1.3.3",
+    "packageId": "",
+    "source": "GitHub: NeoApplications/Neo-Store"
   },
   {
     "name": "Neruppu",
@@ -48941,6 +49061,30 @@
     "version": "2.2.2",
     "packageId": "network.mysterium.vpn",
     "source": "F-Droid"
+  },
+  {
+    "name": "NewPipe (v0.29.3)",
+    "category": "Developer Releases",
+    "detail": "Developer-published APK • NewPipe_v0.29.3.apk",
+    "url": "https://github.com/TeamNewPipe/NewPipe/releases/tag/v0.29.3",
+    "access": "Free",
+    "downloadUrl": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3.apk",
+    "sha256": "0ab2b9b5103bd3173cb4540f9a2fe660d93a44ac17254e7d13b26d1d8f012192",
+    "version": "v0.29.3",
+    "packageId": "",
+    "source": "GitHub: TeamNewPipe/NewPipe"
+  },
+  {
+    "name": "NewPipe (v0.29.3)",
+    "category": "Developer Releases",
+    "detail": "Developer-published APK • NewPipe_v0.29.3_apksigner31.apk",
+    "url": "https://github.com/TeamNewPipe/NewPipe/releases/tag/v0.29.3",
+    "access": "Free",
+    "downloadUrl": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3_apksigner31.apk",
+    "sha256": "0ab2b9b5103bd3173cb4540f9a2fe660d93a44ac17254e7d13b26d1d8f012192",
+    "version": "v0.29.3",
+    "packageId": "",
+    "source": "GitHub: TeamNewPipe/NewPipe"
   },
   {
     "name": "news.androidtv.launchonboot",
